@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         node-version: ["22.22.3", "24.x"]
-    uses: JosephSearle/workflow-catalog/.github/workflows/node-ci.yml@52dc33b701540a49cfc36f03ac93a779631441af # v1.0.0
+    uses: JosephSearle/workflow-catalog/.github/workflows/node-ci.yml@9ecc7aead2bb9b43bc19cb884053f021ab8dbd3f # v1.3.0
     permissions:
       contents: read
     with:
@@ -37,7 +37,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
 
