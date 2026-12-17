@@ -1,7 +1,7 @@
 # Production image for the HTTP entry only (spec §9, FR-3). stdio is never the entry point.
 
 # One pinned base for every stage. Dependabot bumps the tag and digest together.
-FROM node:22.23.3-alpine3.24@sha256:2c752226d477b4a886378baa95b9af252be59301b725fdb0b7e15208131505a8 AS base
+FROM node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392 AS base
 WORKDIR /app
 
 # Compile with the full dependency tree.
